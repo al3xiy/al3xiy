@@ -1,4 +1,4 @@
-# Hi, I’m👋
+# Hi, I’m Alex👋
 
 ### Agentic AI & LLM Infrastructure Engineer | Software Development Engineer
 
@@ -23,7 +23,7 @@ An AI employee that autonomously finds potential customers online.
 - Lets you analyse, contact and convert leads into paying customers
 - Model access through OpenRouter and Groq
 
-### 🎙️ Kenyan Conversational AI Engine
+### 🎙️ Conversational AI Engine
 [Live Demo](https://kenyanconversationalaiengine.vercel.app/) · [Code](https://github.com/AlexNjoroge01/Kenyan-Conversational-AI-Engine)
 
 <a href="https://kenyanconversationalaiengine.vercel.app/">
@@ -38,7 +38,7 @@ Speech-to-text, chat and text-to-speech APIs tuned for Kenyan English, Kiswahili
 - Traced cut-off speech to a repetition guard in the model library, fixed it, and added checks so the worker refuses to serve the wrong model
 - OpenAI-compatible endpoints, health and readiness checks, Docker Compose and a mocked-provider test suite
 
-### ⚖️ Sheria Bot: Kenyan Legal RAG Assistant
+### ⚖️ Sheria Bot: Legal RAG Assistant
 [Live Demo](https://sheriabotke.vercel.app/) · [Code](https://github.com/AlexNjoroge01/Sheria-Bot)
 
 <a href="https://sheriabotke.vercel.app/">
