@@ -1,8 +1,8 @@
-# Hi, I’m Alex Njoroge 👋
+# Hi, I’m Alex 👋
 
 ### Agentic AI & LLM Infrastructure Engineer | Software Development Engineer
 
-I build AI agents, RAG systems and self-hosted model services, from GPU workers to the web apps on top of them. Based in Nairobi, Kenya 🇰🇪
+I build AI agents, RAG systems and self-hosted model services, from GPU workers to the web apps on top of them. 
 
 [Portfolio](https://alexnjorogewebsite.vercel.app)
 
