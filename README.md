@@ -1,8 +1,8 @@
-# Hi, I’m Alex 👋
+# Hi, I’m Alex Njoroge 👋
 
 ### Agentic AI & LLM Infrastructure Engineer | Software Development Engineer
 
-I build AI agents, RAG systems and self-hosted model services, from GPU workers to the web apps on top of them. 
+I build AI agents, RAG systems and self-hosted model services, from GPU workers to the web apps on top of them. Based in Nairobi, Kenya 🇰🇪
 
 [Portfolio](https://alexnjorogewebsite.vercel.app)
 
@@ -13,14 +13,22 @@ I build AI agents, RAG systems and self-hosted model services, from GPU workers 
 ### 🔎 Fynd: AI Lead Generation Agent
 [Live Demo](https://fynd-agent.vercel.app/sign-in) · [Code](https://github.com/al3xiy/fynd)
 
+<a href="https://fynd-agent.vercel.app/sign-in">
+  <img src="screenshots/fynd.png" alt="Fynd landing page" width="700">
+</a>
+
 An AI employee that autonomously finds potential customers online.
 
 - Discovers leads using web search and scraping tools
 - Lets you analyse, contact and convert leads into paying customers
 - Model access through OpenRouter and Groq
 
-### 🎙️ Conversational AI Engine
+### 🎙️ Kenyan Conversational AI Engine
 [Live Demo](https://kenyanconversationalaiengine.vercel.app/) · [Code](https://github.com/AlexNjoroge01/Kenyan-Conversational-AI-Engine)
+
+<a href="https://kenyanconversationalaiengine.vercel.app/">
+  <img src="screenshots/kenyan-ai.png" alt="Kenyan Conversational AI Engine landing page" width="700">
+</a>
 
 Speech-to-text, chat and text-to-speech APIs tuned for Kenyan English, Kiswahili and code-switching.
 
@@ -30,8 +38,12 @@ Speech-to-text, chat and text-to-speech APIs tuned for Kenyan English, Kiswahili
 - Traced cut-off speech to a repetition guard in the model library, fixed it, and added checks so the worker refuses to serve the wrong model
 - OpenAI-compatible endpoints, health and readiness checks, Docker Compose and a mocked-provider test suite
 
-### ⚖️ Sheria Bot: Legal RAG Assistant
+### ⚖️ Sheria Bot: Kenyan Legal RAG Assistant
 [Live Demo](https://sheriabotke.vercel.app/) · [Code](https://github.com/AlexNjoroge01/Sheria-Bot)
+
+<a href="https://sheriabotke.vercel.app/">
+  <img src="screenshots/sheria-bot.png" alt="Sheria Bot landing page" width="700">
+</a>
 
 Answers legal questions grounded in the Constitution, Traffic Act, National Police Service Act and related statutes.
 
@@ -41,6 +53,10 @@ Answers legal questions grounded in the Constitution, Traffic Act, National Poli
 
 ### 📰 Openheim: AI News Agent
 [Live Demo](https://openheim.vercel.app) · [Code](https://github.com/al3xiy/openheim)
+
+<a href="https://openheim.vercel.app">
+  <img src="screenshots/openheim.png" alt="Openheim landing page" width="700">
+</a>
 
 Finds relevant software engineering, AI and tech news from the last 48 hours and sends a report every morning at 7 AM.
 
